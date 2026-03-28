@@ -1,0 +1,12 @@
+2026-03-28 04:24:59.253 [info] 
+
+
+
+
+2026-03-28 04:24:59.276 [info] Extension host agent started.
+2026-03-28 04:25:01.242 [info] [127.0.0.1][e96d98b2][ManagementConnection] New connection established.
+2026-03-28 04:25:01.361 [info] [127.0.0.1][8bbd51a7][ExtensionHostConnection] New connection established.
+2026-03-28 04:25:02.396 [info] [127.0.0.1][8bbd51a7][ExtensionHostConnection] <1454> Launched Extension Host Process.
+2026-03-28 04:25:02.952 [info] [127.0.0.1][8bbd51a7][ExtensionHostConnection] <1454> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-03-28 06:47:04.424 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted

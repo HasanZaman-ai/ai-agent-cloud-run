@@ -1,0 +1,33 @@
+2026-03-28 03:05:18.992 [warning] Dir "/home/rupamroyrock/.pixi/envs" is not watchable (directory does not exist)
+2026-03-28 03:05:19.993 [info] Starting Environment refresh
+2026-03-28 03:05:19.993 [info] Searching for interpreters in posix paths locator
+2026-03-28 03:05:20.004 [info] Searching for pyenv environments
+2026-03-28 03:05:20.004 [info] Searching for conda environments
+2026-03-28 03:05:20.005 [info] Searching for global virtual environments
+2026-03-28 03:05:20.005 [info] Searching for custom virtual environments
+2026-03-28 03:05:20.013 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-03-28 03:05:20.013 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-03-28 03:05:20.018 [info] pyenv is not installed
+2026-03-28 03:05:20.018 [info] Finished searching for pyenv environments: 24 milliseconds
+2026-03-28 03:05:20.018 [info] Finished searching for custom virtual envs: 22 milliseconds
+2026-03-28 03:05:20.033 [info] > conda info --json
+2026-03-28 03:05:20.048 [info] > hatch env show --json
+2026-03-28 03:05:20.048 [info] cwd: .
+2026-03-28 03:05:20.062 [info] > pyenv which python
+2026-03-28 03:05:20.062 [info] cwd: .
+2026-03-28 03:05:20.062 [info] Finished searching for global virtual envs: 67 milliseconds
+2026-03-28 03:05:20.072 [info] Found: /bin/python --> /bin/python3.12
+2026-03-28 03:05:20.073 [info] Found: /bin/python3 --> /bin/python3.12
+2026-03-28 03:05:20.074 [info] Found: /bin/python3.12 --> /bin/python3.12
+2026-03-28 03:05:20.090 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2026-03-28 03:05:20.090 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2026-03-28 03:05:20.091 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2026-03-28 03:05:20.974 [info] Finished searching for interpreters in posix paths locator: 973 milliseconds
+2026-03-28 03:05:20.974 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-03-28 03:05:21.023 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-03-28 03:05:21.023 [info] Environments refresh paths discovered (event): 1033 milliseconds
+2026-03-28 03:05:21.023 [info] Environments refresh paths discovered: 1033 milliseconds
+2026-03-28 03:05:21.100 [info] Environments refresh finished (event): 1110 milliseconds
+2026-03-28 03:05:21.117 [info] Environment refresh took 1126 milliseconds
+2026-03-28 03:05:21.144 [info] Python interpreter path: /bin/python
+2026-03-28 03:05:24.079 [info] Starting Jedi language server for rupamroyrock.

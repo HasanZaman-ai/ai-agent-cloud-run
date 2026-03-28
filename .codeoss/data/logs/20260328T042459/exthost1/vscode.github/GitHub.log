@@ -1,0 +1,2 @@
+2026-03-28 04:25:09.221 [info] Log level: Info
+2026-03-28 06:39:40.630 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for HasanZaman-ai/ai-agent-cloud-run: Error: No GitHub authentication session available.

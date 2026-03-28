@@ -1,0 +1,149 @@
+2026-03-28 04:25:09.052 [warning] Dir "/home/rupamroyrock/.pixi/envs" is not watchable (directory does not exist)
+2026-03-28 04:25:12.437 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-03-28 04:25:12.454 [info] Python interpreter path: /bin/python
+2026-03-28 04:25:12.781 [info] > pyenv which python
+2026-03-28 04:25:12.781 [info] cwd: .
+2026-03-28 04:25:15.289 [info] Starting Jedi language server for rupamroyrock.
+2026-03-28 04:27:24.067 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/agent.py
+2026-03-28 05:08:36.948 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:08:38.200 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:08:47.216 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:09:03.562 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:09:08.599 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:09:24.095 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rupamroyrock/ai-agent/requirements.txt
+2026-03-28 05:09:24.095 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./ai-agent/requirements.txt
+2026-03-28 05:09:28.806 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rupamroyrock/ai-agent/requirements.txt
+2026-03-28 05:09:28.807 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./ai-agent/requirements.txt
+2026-03-28 05:09:31.366 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rupamroyrock/ai-agent/requirements.txt
+2026-03-28 05:09:31.366 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./ai-agent/requirements.txt
+2026-03-28 05:09:34.779 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rupamroyrock/ai-agent/requirements.txt
+2026-03-28 05:09:34.779 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./ai-agent/requirements.txt
+2026-03-28 05:09:36.734 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rupamroyrock/ai-agent/requirements.txt
+2026-03-28 05:09:36.734 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./ai-agent/requirements.txt
+2026-03-28 05:09:38.985 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rupamroyrock/ai-agent/requirements.txt
+2026-03-28 05:09:38.985 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./ai-agent/requirements.txt
+2026-03-28 05:34:53.933 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:34:59.249 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:55:07.559 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:55:12.567 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
+2026-03-28 05:55:15.692 [info] Discover tests for workspace name: rupamroyrock - uri: /home/rupamroyrock/ai-agent/main.py
